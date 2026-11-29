@@ -1,0 +1,827 @@
+{
+  "normal": {
+    "name": "酸奶杯围标加印",
+    "query": "酸奶",
+    "as_of": "2026-11-16T10:45:00+08:00",
+    "ticket": {
+      "line": "flexo-4",
+      "stock": "PET-PE",
+      "die": "D-008",
+      "circumference": "508mm",
+      "width": "42cm",
+      "colors": [
+        "CMYK",
+        "白墨"
+      ],
+      "quantity": 7000,
+      "food_contact": true
+    },
+    "presses": {
+      "flexo-4": {
+        "max_width_mm": 460,
+        "repeat_tolerance_mm": "0.15",
+        "current_inks": [
+          "CMYK",
+          "白墨"
+        ],
+        "rack_minutes": {
+          "R1": 3,
+          "R8": 12
+        },
+        "mount_min": 9,
+        "wash_min": 3.5,
+        "line_rate": 2.5,
+        "waste_m": 6,
+        "price_per_meter": 0.4,
+        "new_plate_yuan": 385
+      }
+    },
+    "plates": [
+      {
+        "plate_id": "P-17",
+        "revision": 2,
+        "title": "常鲜酸奶杯围标",
+        "filed": "2026-06-01T09:00:00+08:00",
+        "live": "2026-07-01T00:00:00+08:00",
+        "end": null,
+        "retired": false,
+        "keywords": [
+          "酸奶",
+          "冷藏杯",
+          "复合膜"
+        ],
+        "colors": [
+          "CMYK",
+          "白墨"
+        ],
+        "lines": [
+          "flexo-4"
+        ],
+        "loaded_units": [
+          "CMYK",
+          "白墨"
+        ],
+        "die": "d-008",
+        "circumference_mm": "508.00",
+        "width_mm": "425",
+        "stock": "pet-pe",
+        "low_migration": true,
+        "remaining_impressions": 18000,
+        "rack": "R1",
+        "conditioning_yuan": "12.00"
+      },
+      {
+        "plate_id": "P-17",
+        "revision": 1,
+        "title": "常鲜印版试车版",
+        "filed": "2026-06-01T09:00:00+08:00",
+        "live": "2026-07-01T00:00:00+08:00",
+        "end": null,
+        "retired": false,
+        "keywords": [
+          "酸奶",
+          "冷藏杯",
+          "复合膜"
+        ],
+        "colors": [
+          "CMYK",
+          "白墨"
+        ],
+        "lines": [
+          "flexo-4"
+        ],
+        "loaded_units": [
+          "CMYK",
+          "白墨"
+        ],
+        "die": "d-008",
+        "circumference_mm": "508.00",
+        "width_mm": "425",
+        "stock": "pet-pe",
+        "low_migration": true,
+        "remaining_impressions": 18000,
+        "rack": "R1",
+        "conditioning_yuan": "75.00"
+      },
+      {
+        "plate_id": "P-17",
+        "revision": 3,
+        "title": "常鲜暗底色调整",
+        "filed": "2026-11-21T09:00:00+08:00",
+        "live": "2026-07-01T00:00:00+08:00",
+        "end": null,
+        "retired": false,
+        "keywords": [
+          "酸奶",
+          "冷藏杯",
+          "复合膜"
+        ],
+        "colors": [
+          "CMYK",
+          "白墨"
+        ],
+        "lines": [
+          "flexo-4"
+        ],
+        "loaded_units": [
+          "CMYK",
+          "白墨"
+        ],
+        "die": "d-008",
+        "circumference_mm": "508.00",
+        "width_mm": "425",
+        "stock": "pet-pe",
+        "low_migration": true,
+        "remaining_impressions": 18000,
+        "rack": "R1",
+        "conditioning_yuan": "12.00"
+      },
+      {
+        "plate_id": "P-26",
+        "revision": 1,
+        "title": "风味酸奶冷藏杯",
+        "filed": "2026-06-01T09:00:00+08:00",
+        "live": "2026-07-01T00:00:00+08:00",
+        "end": null,
+        "retired": false,
+        "keywords": [
+          "酸奶",
+          "冷藏杯",
+          "复合膜"
+        ],
+        "colors": [
+          "CMYK",
+          "白墨"
+        ],
+        "lines": [
+          "flexo-4"
+        ],
+        "loaded_units": [
+          "白墨",
+          "CMYK"
+        ],
+        "die": "d-008",
+        "circumference_mm": "508.00",
+        "width_mm": "425",
+        "stock": "pet-pe",
+        "low_migration": true,
+        "remaining_impressions": 12000,
+        "rack": "R8",
+        "conditioning_yuan": "12.00"
+      },
+      {
+        "plate_id": "P-54",
+        "revision": 4,
+        "title": "酸奶围标出口留档",
+        "filed": "2026-06-01T09:00:00+08:00",
+        "live": "2026-07-01T00:00:00+08:00",
+        "end": null,
+        "retired": false,
+        "keywords": [
+          "酸奶",
+          "冷藏杯",
+          "复合膜"
+        ],
+        "colors": [
+          "CMYK",
+          "白墨"
+        ],
+        "lines": [
+          "flexo-4"
+        ],
+        "loaded_units": [
+          "CMYK",
+          "白墨"
+        ],
+        "die": "d-008",
+        "circumference_mm": "508.00",
+        "width_mm": "425",
+        "stock": "paper",
+        "low_migration": false,
+        "remaining_impressions": 18000,
+        "rack": "R1",
+        "conditioning_yuan": "12.00"
+      },
+      {
+        "plate_id": "P-31",
+        "revision": 1,
+        "title": "蜂蜜坚果外箱贴",
+        "filed": "2026-06-01T09:00:00+08:00",
+        "live": "2026-07-01T00:00:00+08:00",
+        "end": null,
+        "retired": false,
+        "keywords": [
+          "蜂蜜",
+          "坚果"
+        ],
+        "colors": [
+          "CMYK",
+          "白墨"
+        ],
+        "lines": [
+          "flexo-4"
+        ],
+        "loaded_units": [
+          "CMYK",
+          "白墨"
+        ],
+        "die": "d-box",
+        "circumference_mm": "508.00",
+        "width_mm": "425",
+        "stock": "pet-pe",
+        "low_migration": true,
+        "remaining_impressions": 18000,
+        "rack": "R1",
+        "conditioning_yuan": "12.00"
+      },
+      {
+        "plate_id": "P-62",
+        "revision": 2,
+        "title": "酸奶试切纸版",
+        "filed": "2026-06-01T09:00:00+08:00",
+        "live": "2026-07-01T00:00:00+08:00",
+        "end": null,
+        "retired": false,
+        "keywords": [
+          "酸奶",
+          "冷藏杯",
+          "复合膜"
+        ],
+        "colors": [
+          "CMYK",
+          "白墨"
+        ],
+        "lines": [
+          "flexo-4"
+        ],
+        "loaded_units": [
+          "CMYK",
+          "白墨"
+        ],
+        "die": "d-008",
+        "circumference_mm": "508.00",
+        "width_mm": "425",
+        "stock": "pet-pe",
+        "low_migration": true,
+        "remaining_impressions": 5500,
+        "rack": "R1",
+        "conditioning_yuan": "12.00"
+      }
+    ],
+    "release": {
+      "limit": 5,
+      "minimum_savings_yuan": 10,
+      "relevance_weight": 0.45
+    }
+  },
+  "edge": {
+    "name": "紧急启机时切换印色顺序",
+    "query": "酸奶",
+    "as_of": "2026-11-16T10:45:00+08:00",
+    "ticket": {
+      "line": "flexo-4",
+      "stock": "PET-PE",
+      "die": "D-008",
+      "circumference": "508mm",
+      "width": "42cm",
+      "colors": [
+        "CMYK",
+        "白墨"
+      ],
+      "quantity": 7000,
+      "food_contact": true
+    },
+    "presses": {
+      "flexo-4": {
+        "max_width_mm": 460,
+        "repeat_tolerance_mm": "0.15",
+        "current_inks": [
+          "白墨",
+          "CMYK"
+        ],
+        "rack_minutes": {
+          "R1": 3,
+          "R8": 5
+        },
+        "mount_min": 9,
+        "wash_min": 3.5,
+        "line_rate": 2.5,
+        "waste_m": 6,
+        "price_per_meter": 0.4,
+        "new_plate_yuan": 385
+      }
+    },
+    "plates": [
+      {
+        "plate_id": "P-17",
+        "revision": 2,
+        "title": "常鲜酸奶杯围标",
+        "filed": "2026-06-01T09:00:00+08:00",
+        "live": "2026-07-01T00:00:00+08:00",
+        "end": null,
+        "retired": false,
+        "keywords": [
+          "酸奶",
+          "冷藏杯",
+          "复合膜"
+        ],
+        "colors": [
+          "CMYK",
+          "白墨"
+        ],
+        "lines": [
+          "flexo-4"
+        ],
+        "loaded_units": [
+          "CMYK",
+          "白墨"
+        ],
+        "die": "d-008",
+        "circumference_mm": "508.00",
+        "width_mm": "425",
+        "stock": "pet-pe",
+        "low_migration": true,
+        "remaining_impressions": 18000,
+        "rack": "R1",
+        "conditioning_yuan": "37.00"
+      },
+      {
+        "plate_id": "P-17",
+        "revision": 1,
+        "title": "常鲜印版试车版",
+        "filed": "2026-06-01T09:00:00+08:00",
+        "live": "2026-07-01T00:00:00+08:00",
+        "end": null,
+        "retired": false,
+        "keywords": [
+          "酸奶",
+          "冷藏杯",
+          "复合膜"
+        ],
+        "colors": [
+          "CMYK",
+          "白墨"
+        ],
+        "lines": [
+          "flexo-4"
+        ],
+        "loaded_units": [
+          "CMYK",
+          "白墨"
+        ],
+        "die": "d-008",
+        "circumference_mm": "508.00",
+        "width_mm": "425",
+        "stock": "pet-pe",
+        "low_migration": true,
+        "remaining_impressions": 18000,
+        "rack": "R1",
+        "conditioning_yuan": "75.00"
+      },
+      {
+        "plate_id": "P-17",
+        "revision": 3,
+        "title": "常鲜暗底色调整",
+        "filed": "2026-11-21T09:00:00+08:00",
+        "live": "2026-07-01T00:00:00+08:00",
+        "end": null,
+        "retired": false,
+        "keywords": [
+          "酸奶",
+          "冷藏杯",
+          "复合膜"
+        ],
+        "colors": [
+          "CMYK",
+          "白墨"
+        ],
+        "lines": [
+          "flexo-4"
+        ],
+        "loaded_units": [
+          "CMYK",
+          "白墨"
+        ],
+        "die": "d-008",
+        "circumference_mm": "508.00",
+        "width_mm": "425",
+        "stock": "pet-pe",
+        "low_migration": true,
+        "remaining_impressions": 18000,
+        "rack": "R1",
+        "conditioning_yuan": "12.00"
+      },
+      {
+        "plate_id": "P-26",
+        "revision": 1,
+        "title": "风味酸奶冷藏杯",
+        "filed": "2026-06-01T09:00:00+08:00",
+        "live": "2026-07-01T00:00:00+08:00",
+        "end": null,
+        "retired": false,
+        "keywords": [
+          "酸奶",
+          "冷藏杯",
+          "复合膜"
+        ],
+        "colors": [
+          "CMYK",
+          "白墨"
+        ],
+        "lines": [
+          "flexo-4"
+        ],
+        "loaded_units": [
+          "白墨",
+          "CMYK"
+        ],
+        "die": "d-008",
+        "circumference_mm": "508.00",
+        "width_mm": "425",
+        "stock": "pet-pe",
+        "low_migration": true,
+        "remaining_impressions": 12000,
+        "rack": "R8",
+        "conditioning_yuan": "12.00"
+      },
+      {
+        "plate_id": "P-54",
+        "revision": 4,
+        "title": "酸奶围标出口留档",
+        "filed": "2026-06-01T09:00:00+08:00",
+        "live": "2026-07-01T00:00:00+08:00",
+        "end": null,
+        "retired": false,
+        "keywords": [
+          "酸奶",
+          "冷藏杯",
+          "复合膜"
+        ],
+        "colors": [
+          "CMYK",
+          "白墨"
+        ],
+        "lines": [
+          "flexo-4"
+        ],
+        "loaded_units": [
+          "CMYK",
+          "白墨"
+        ],
+        "die": "d-008",
+        "circumference_mm": "508.00",
+        "width_mm": "425",
+        "stock": "paper",
+        "low_migration": false,
+        "remaining_impressions": 18000,
+        "rack": "R1",
+        "conditioning_yuan": "12.00"
+      },
+      {
+        "plate_id": "P-31",
+        "revision": 1,
+        "title": "蜂蜜坚果外箱贴",
+        "filed": "2026-06-01T09:00:00+08:00",
+        "live": "2026-07-01T00:00:00+08:00",
+        "end": null,
+        "retired": false,
+        "keywords": [
+          "蜂蜜",
+          "坚果"
+        ],
+        "colors": [
+          "CMYK",
+          "白墨"
+        ],
+        "lines": [
+          "flexo-4"
+        ],
+        "loaded_units": [
+          "CMYK",
+          "白墨"
+        ],
+        "die": "d-box",
+        "circumference_mm": "508.00",
+        "width_mm": "425",
+        "stock": "pet-pe",
+        "low_migration": true,
+        "remaining_impressions": 18000,
+        "rack": "R1",
+        "conditioning_yuan": "12.00"
+      },
+      {
+        "plate_id": "P-62",
+        "revision": 2,
+        "title": "酸奶试切纸版",
+        "filed": "2026-06-01T09:00:00+08:00",
+        "live": "2026-07-01T00:00:00+08:00",
+        "end": null,
+        "retired": false,
+        "keywords": [
+          "酸奶",
+          "冷藏杯",
+          "复合膜"
+        ],
+        "colors": [
+          "CMYK",
+          "白墨"
+        ],
+        "lines": [
+          "flexo-4"
+        ],
+        "loaded_units": [
+          "CMYK",
+          "白墨"
+        ],
+        "die": "d-008",
+        "circumference_mm": "508.00",
+        "width_mm": "425",
+        "stock": "pet-pe",
+        "low_migration": true,
+        "remaining_impressions": 5500,
+        "rack": "R1",
+        "conditioning_yuan": "12.00"
+      }
+    ],
+    "release": {
+      "limit": 5,
+      "minimum_savings_yuan": 10,
+      "relevance_weight": 0.45
+    }
+  },
+  "empty": {
+    "name": "超出复用寿命的大单",
+    "query": "酸奶",
+    "as_of": "2026-11-16T10:45:00+08:00",
+    "ticket": {
+      "line": "flexo-4",
+      "stock": "PET-PE",
+      "die": "D-008",
+      "circumference": "508mm",
+      "width": "42cm",
+      "colors": [
+        "CMYK",
+        "白墨"
+      ],
+      "quantity": 50000,
+      "food_contact": true
+    },
+    "presses": {
+      "flexo-4": {
+        "max_width_mm": 460,
+        "repeat_tolerance_mm": "0.15",
+        "current_inks": [
+          "CMYK",
+          "白墨"
+        ],
+        "rack_minutes": {
+          "R1": 3,
+          "R8": 12
+        },
+        "mount_min": 9,
+        "wash_min": 3.5,
+        "line_rate": 2.5,
+        "waste_m": 6,
+        "price_per_meter": 0.4,
+        "new_plate_yuan": 385
+      }
+    },
+    "plates": [
+      {
+        "plate_id": "P-17",
+        "revision": 2,
+        "title": "常鲜酸奶杯围标",
+        "filed": "2026-06-01T09:00:00+08:00",
+        "live": "2026-07-01T00:00:00+08:00",
+        "end": null,
+        "retired": false,
+        "keywords": [
+          "酸奶",
+          "冷藏杯",
+          "复合膜"
+        ],
+        "colors": [
+          "CMYK",
+          "白墨"
+        ],
+        "lines": [
+          "flexo-4"
+        ],
+        "loaded_units": [
+          "CMYK",
+          "白墨"
+        ],
+        "die": "d-008",
+        "circumference_mm": "508.00",
+        "width_mm": "425",
+        "stock": "pet-pe",
+        "low_migration": true,
+        "remaining_impressions": 18000,
+        "rack": "R1",
+        "conditioning_yuan": "12.00"
+      },
+      {
+        "plate_id": "P-17",
+        "revision": 1,
+        "title": "常鲜印版试车版",
+        "filed": "2026-06-01T09:00:00+08:00",
+        "live": "2026-07-01T00:00:00+08:00",
+        "end": null,
+        "retired": false,
+        "keywords": [
+          "酸奶",
+          "冷藏杯",
+          "复合膜"
+        ],
+        "colors": [
+          "CMYK",
+          "白墨"
+        ],
+        "lines": [
+          "flexo-4"
+        ],
+        "loaded_units": [
+          "CMYK",
+          "白墨"
+        ],
+        "die": "d-008",
+        "circumference_mm": "508.00",
+        "width_mm": "425",
+        "stock": "pet-pe",
+        "low_migration": true,
+        "remaining_impressions": 18000,
+        "rack": "R1",
+        "conditioning_yuan": "75.00"
+      },
+      {
+        "plate_id": "P-17",
+        "revision": 3,
+        "title": "常鲜暗底色调整",
+        "filed": "2026-11-21T09:00:00+08:00",
+        "live": "2026-07-01T00:00:00+08:00",
+        "end": null,
+        "retired": false,
+        "keywords": [
+          "酸奶",
+          "冷藏杯",
+          "复合膜"
+        ],
+        "colors": [
+          "CMYK",
+          "白墨"
+        ],
+        "lines": [
+          "flexo-4"
+        ],
+        "loaded_units": [
+          "CMYK",
+          "白墨"
+        ],
+        "die": "d-008",
+        "circumference_mm": "508.00",
+        "width_mm": "425",
+        "stock": "pet-pe",
+        "low_migration": true,
+        "remaining_impressions": 18000,
+        "rack": "R1",
+        "conditioning_yuan": "12.00"
+      },
+      {
+        "plate_id": "P-26",
+        "revision": 1,
+        "title": "风味酸奶冷藏杯",
+        "filed": "2026-06-01T09:00:00+08:00",
+        "live": "2026-07-01T00:00:00+08:00",
+        "end": null,
+        "retired": false,
+        "keywords": [
+          "酸奶",
+          "冷藏杯",
+          "复合膜"
+        ],
+        "colors": [
+          "CMYK",
+          "白墨"
+        ],
+        "lines": [
+          "flexo-4"
+        ],
+        "loaded_units": [
+          "白墨",
+          "CMYK"
+        ],
+        "die": "d-008",
+        "circumference_mm": "508.00",
+        "width_mm": "425",
+        "stock": "pet-pe",
+        "low_migration": true,
+        "remaining_impressions": 12000,
+        "rack": "R8",
+        "conditioning_yuan": "12.00"
+      },
+      {
+        "plate_id": "P-54",
+        "revision": 4,
+        "title": "酸奶围标出口留档",
+        "filed": "2026-06-01T09:00:00+08:00",
+        "live": "2026-07-01T00:00:00+08:00",
+        "end": null,
+        "retired": false,
+        "keywords": [
+          "酸奶",
+          "冷藏杯",
+          "复合膜"
+        ],
+        "colors": [
+          "CMYK",
+          "白墨"
+        ],
+        "lines": [
+          "flexo-4"
+        ],
+        "loaded_units": [
+          "CMYK",
+          "白墨"
+        ],
+        "die": "d-008",
+        "circumference_mm": "508.00",
+        "width_mm": "425",
+        "stock": "paper",
+        "low_migration": false,
+        "remaining_impressions": 18000,
+        "rack": "R1",
+        "conditioning_yuan": "12.00"
+      },
+      {
+        "plate_id": "P-31",
+        "revision": 1,
+        "title": "蜂蜜坚果外箱贴",
+        "filed": "2026-06-01T09:00:00+08:00",
+        "live": "2026-07-01T00:00:00+08:00",
+        "end": null,
+        "retired": false,
+        "keywords": [
+          "蜂蜜",
+          "坚果"
+        ],
+        "colors": [
+          "CMYK",
+          "白墨"
+        ],
+        "lines": [
+          "flexo-4"
+        ],
+        "loaded_units": [
+          "CMYK",
+          "白墨"
+        ],
+        "die": "d-box",
+        "circumference_mm": "508.00",
+        "width_mm": "425",
+        "stock": "pet-pe",
+        "low_migration": true,
+        "remaining_impressions": 18000,
+        "rack": "R1",
+        "conditioning_yuan": "12.00"
+      },
+      {
+        "plate_id": "P-62",
+        "revision": 2,
+        "title": "酸奶试切纸版",
+        "filed": "2026-06-01T09:00:00+08:00",
+        "live": "2026-07-01T00:00:00+08:00",
+        "end": null,
+        "retired": false,
+        "keywords": [
+          "酸奶",
+          "冷藏杯",
+          "复合膜"
+        ],
+        "colors": [
+          "CMYK",
+          "白墨"
+        ],
+        "lines": [
+          "flexo-4"
+        ],
+        "loaded_units": [
+          "CMYK",
+          "白墨"
+        ],
+        "die": "d-008",
+        "circumference_mm": "508.00",
+        "width_mm": "425",
+        "stock": "pet-pe",
+        "low_migration": true,
+        "remaining_impressions": 5500,
+        "rack": "R1",
+        "conditioning_yuan": "12.00"
+      }
+    ],
+    "release": {
+      "limit": 5,
+      "minimum_savings_yuan": 10,
+      "relevance_weight": 0.45
+    }
+  }
+}
